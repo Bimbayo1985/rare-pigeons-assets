@@ -797,6 +797,18 @@
 { 
 "asset": "XCPETSGEON",
 "image": "https://raw.githubusercontent.com/Bimbayo1985/rare-pigeons-assets/refs/heads/main/images/XCPETSGEON.png"
+},
+{ 
+"asset": "CHIMNEYPGN",
+"image": "https://raw.githubusercontent.com/Bimbayo1985/rare-pigeons-assets/refs/heads/main/images/CHIMNEYPGN.png"
+},
+{ 
+"asset": "TESLAPIGEON",
+"image": "https://raw.githubusercontent.com/Bimbayo1985/rare-pigeons-assets/refs/heads/main/images/TESLAPIGEON.png"
+},
+{ 
+"asset": "TIGHTROPEPGN",
+"image": "https://raw.githubusercontent.com/Bimbayo1985/rare-pigeons-assets/refs/heads/main/images/TIGHTROPEPGN.png"
 }
 ]
 }
