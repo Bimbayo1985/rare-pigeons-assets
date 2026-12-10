@@ -3,75 +3,75 @@
   "holders": [
     {
       "address": "1K3wUPfs6b6EUNWFTrSPguwzTzWHd7UeWu",
-      "uniqueCards": 164
+      "uniqueCards": 163
     },
     {
       "address": "1Gs25JCECtjRH2PaeeT5LTV9ZqSNHpVBv1",
-      "uniqueCards": 161
+      "uniqueCards": 158
     },
     {
       "address": "13H79p5ePrVAkhTxqkvHS5bCc2fWrr4QoN",
-      "uniqueCards": 155
+      "uniqueCards": 152
     },
     {
       "address": "14udFRS6AdnQNJZn9RZ1H3LtSqP7k2UeTC",
-      "uniqueCards": 107
+      "uniqueCards": 106
     },
     {
       "address": "bc1qwfq4cw64mr5k0evcd70pq46cnq005tf9fskw4c",
-      "uniqueCards": 94
+      "uniqueCards": 93
     },
     {
       "address": "1Aw8NkS7AzW6yQgnT4YmEzADj7LAPLnZ65",
-      "uniqueCards": 73
+      "uniqueCards": 70
     },
     {
       "address": "15yG8DX3QWEhKPCSxiHkZ4cmEda6ExnLyi",
-      "uniqueCards": 65
-    },
-    {
-      "address": "1FnM7akSCD8G3fRQHCUEXRCfL35gptsPZB",
-      "uniqueCards": 49
+      "uniqueCards": 62
     },
     {
       "address": "1BH9sBVQ645gx2D3pfkc95SSvvEXpFhw2N",
       "uniqueCards": 47
     },
     {
+      "address": "1FnM7akSCD8G3fRQHCUEXRCfL35gptsPZB",
+      "uniqueCards": 46
+    },
+    {
       "address": "138kNmWCdJxGUGUxMzgcjMpHVhqGaDrh1k",
-      "uniqueCards": 45
-    },
-    {
-      "address": "1PtyNjFBBCKhUQGbqN5nLLQuDbMaQRL7wF",
-      "uniqueCards": 45
-    },
-    {
-      "address": "1AkGM1vi7mQqLZdYa95RTPb5XcRiYrhTdy",
       "uniqueCards": 44
     },
     {
-      "address": "1JDogZS6tQcSxwfxhv6XKKjcyicYA4Feev",
+      "address": "1PtyNjFBBCKhUQGbqN5nLLQuDbMaQRL7wF",
+      "uniqueCards": 44
+    },
+    {
+      "address": "1AkGM1vi7mQqLZdYa95RTPb5XcRiYrhTdy",
       "uniqueCards": 43
     },
     {
+      "address": "1JDogZS6tQcSxwfxhv6XKKjcyicYA4Feev",
+      "uniqueCards": 42
+    },
+    {
       "address": "178etygrwEeeyQso9we85rUqYZbkiqzL4A",
-      "uniqueCards": 41
+      "uniqueCards": 40
     },
     {
       "address": "15dvLyXTstk7nLJ4oUXtrKc9sqccdhzLzS",
-      "uniqueCards": 41
+      "uniqueCards": 40
     },
     {
       "address": "1CZ2VVEnhFQHp1bmHd5WjGf7ERyKNQf4bg",
-      "uniqueCards": 41
+      "uniqueCards": 40
     },
     {
       "address": "1Mqy489eEPBLn5P3ZjZJ1ZsDyLdGioSsaE",
-      "uniqueCards": 39
+      "uniqueCards": 38
     },
     {
       "address": "13j9aWM7hAJCgpFq2uWPUtJ36ZiCX139DG",
-      "uniqueCards": 38
+      "uniqueCards": 37
     },
     {
       "address": "bc1qfgqx0q3ptr6gfy38kn5ehs4dzfg06y7up328e0",
@@ -79,19 +79,19 @@
     },
     {
       "address": "1AwS3wRFNCoymKs69BXjAA4VfgWvuKvx4j",
-      "uniqueCards": 34
-    },
-    {
-      "address": "1m8vd7FPHtS8fu6NQduCibfjCt3T8UPoz",
       "uniqueCards": 33
     },
     {
-      "address": "115K3XMNkqwbagbxYzG7EsQoVxHGcfghM8",
+      "address": "1m8vd7FPHtS8fu6NQduCibfjCt3T8UPoz",
       "uniqueCards": 32
     },
     {
+      "address": "115K3XMNkqwbagbxYzG7EsQoVxHGcfghM8",
+      "uniqueCards": 31
+    },
+    {
       "address": "1Lo3TfYPqqJYJ95qS4cCTFXAb3Th67h8eN",
-      "uniqueCards": 32
+      "uniqueCards": 31
     },
     {
       "address": "1Ma25Zk25MM1ig2VVrH8XWKT8GSVDsRPLz",
@@ -107,10 +107,6 @@
     },
     {
       "address": "19gT5fW7HLVu44QzemvMuXA3giAXa1qsWU",
-      "uniqueCards": 23
-    },
-    {
-      "address": "1Mq8jAW43ULNgmq4esDZaNGTZasBC56ooz",
       "uniqueCards": 22
     },
     {
@@ -118,15 +114,19 @@
       "uniqueCards": 22
     },
     {
+      "address": "1Mq8jAW43ULNgmq4esDZaNGTZasBC56ooz",
+      "uniqueCards": 21
+    },
+    {
       "address": "1DJ64TSro9AmnV3RLZqBfnqtTFUUvmmWky",
       "uniqueCards": 20
     },
     {
-      "address": "1BRiBEceoN3w9oCas2QBXbGJRRKNWvCHsF",
-      "uniqueCards": 19
+      "address": "1L1EBBB468hK4NKLMC8XqbbskPXc7U9EUD",
+      "uniqueCards": 18
     },
     {
-      "address": "1L1EBBB468hK4NKLMC8XqbbskPXc7U9EUD",
+      "address": "1BRiBEceoN3w9oCas2QBXbGJRRKNWvCHsF",
       "uniqueCards": 18
     },
     {
@@ -138,23 +138,11 @@
       "uniqueCards": 18
     },
     {
-      "address": "173cE6ScUFCmBLCqZeG18ij6r9KHRPbAjC",
-      "uniqueCards": 14
-    },
-    {
       "address": "bc1qa76w4wr8l854mzuaes75hcy8d923sll06v6vwf",
       "uniqueCards": 14
     },
     {
-      "address": "1691c3ZYSNmJc3PJGnkex5fnFdsw34LH57",
-      "uniqueCards": 13
-    },
-    {
-      "address": "1M6arvapNSFrQ9M8j8A4Zea6HofwqbQLhR",
-      "uniqueCards": 13
-    },
-    {
-      "address": "1P7SQikMnHLnbHFKfJuEP3vpyq8KSeMYKe",
+      "address": "173cE6ScUFCmBLCqZeG18ij6r9KHRPbAjC",
       "uniqueCards": 13
     },
     {
@@ -162,15 +150,15 @@
       "uniqueCards": 13
     },
     {
-      "address": "bc1qhx06tknt7y6xajy4g6r3r2j2jxhf6yzz9jrlxj",
+      "address": "1691c3ZYSNmJc3PJGnkex5fnFdsw34LH57",
       "uniqueCards": 12
     },
     {
-      "address": "1KefzFQ7i8W72fQogJLMKWxriHafAXCZuZ",
+      "address": "1M6arvapNSFrQ9M8j8A4Zea6HofwqbQLhR",
       "uniqueCards": 12
     },
     {
-      "address": "1EZeMpwxUuBJ63B5WX1vohn4M2PDYDfgQh",
+      "address": "1P7SQikMnHLnbHFKfJuEP3vpyq8KSeMYKe",
       "uniqueCards": 12
     },
     {
@@ -186,27 +174,39 @@
       "uniqueCards": 12
     },
     {
+      "address": "bc1qhx06tknt7y6xajy4g6r3r2j2jxhf6yzz9jrlxj",
+      "uniqueCards": 11
+    },
+    {
+      "address": "1KefzFQ7i8W72fQogJLMKWxriHafAXCZuZ",
+      "uniqueCards": 11
+    },
+    {
+      "address": "1EZeMpwxUuBJ63B5WX1vohn4M2PDYDfgQh",
+      "uniqueCards": 11
+    },
+    {
       "address": "14VhF5JGExMn4qkN2RiMqNvCwpqmFvbQaz",
       "uniqueCards": 11
-    },
-    {
-      "address": "1JQiE7sYCfAxjkJvYinYWAAYokwb9hFawR",
-      "uniqueCards": 11
-    },
-    {
-      "address": "17hxupddtL5z3RusNNgUUmK1EQiCXUhe6z",
-      "uniqueCards": 10
-    },
-    {
-      "address": "1LWLicRBi9EPcdnkJ2w7FaMQfdZoEiFETd",
-      "uniqueCards": 10
     },
     {
       "address": "1KjX8M181xsyH4pivN5YR6QUsnxXfQYx5i",
       "uniqueCards": 10
     },
     {
+      "address": "1JQiE7sYCfAxjkJvYinYWAAYokwb9hFawR",
+      "uniqueCards": 10
+    },
+    {
       "address": "12xYPaWadCu7vWDm9p3s3nziVh75eDN1Bo",
+      "uniqueCards": 9
+    },
+    {
+      "address": "17hxupddtL5z3RusNNgUUmK1EQiCXUhe6z",
+      "uniqueCards": 9
+    },
+    {
+      "address": "1LWLicRBi9EPcdnkJ2w7FaMQfdZoEiFETd",
       "uniqueCards": 9
     },
     {
@@ -246,10 +246,6 @@
       "uniqueCards": 6
     },
     {
-      "address": "1NfJnJdAdmm2rJCFW54NsAKqqTTMexCNJ3",
-      "uniqueCards": 5
-    },
-    {
       "address": "1DtVof3tnii8c5Skiv8Jcv1v4XuJM8qjRM",
       "uniqueCards": 5
     },
@@ -271,6 +267,10 @@
     },
     {
       "address": "1AhCBPBYEFc6fzTHW9ca7wHjYxPz1k9jan",
+      "uniqueCards": 4
+    },
+    {
+      "address": "1NfJnJdAdmm2rJCFW54NsAKqqTTMexCNJ3",
       "uniqueCards": 4
     },
     {
@@ -318,18 +318,6 @@
       "uniqueCards": 3
     },
     {
-      "address": "bc1qfxce9xrapn2zum0r0wqajtc6mh03ydej6edcuc",
-      "uniqueCards": 3
-    },
-    {
-      "address": "bc1qdvlghfljgxk365rcm2a9f4weefv8ayjsj485lw",
-      "uniqueCards": 3
-    },
-    {
-      "address": "bc1ps9av86ymmlzy9zj3a8pn6g94pz4j5e0kagv3td3wutaagfjvekjs26m3s4",
-      "uniqueCards": 3
-    },
-    {
       "address": "1Jk9QhWt2SF8ibhW2FT4ggSjfyzX2MMM7r",
       "uniqueCards": 3
     },
@@ -363,6 +351,18 @@
     },
     {
       "address": "1HJ3PpDV3LxiWVTKnMhVrbUwBZXrGxUPqH",
+      "uniqueCards": 2
+    },
+    {
+      "address": "bc1qfxce9xrapn2zum0r0wqajtc6mh03ydej6edcuc",
+      "uniqueCards": 2
+    },
+    {
+      "address": "bc1qdvlghfljgxk365rcm2a9f4weefv8ayjsj485lw",
+      "uniqueCards": 2
+    },
+    {
+      "address": "bc1ps9av86ymmlzy9zj3a8pn6g94pz4j5e0kagv3td3wutaagfjvekjs26m3s4",
       "uniqueCards": 2
     },
     {
@@ -818,5 +818,5 @@
       "uniqueCards": 1
     }
   ],
-  "updatedAt": "2026-12-09T23:19:08.964Z"
+  "updatedAt": "2026-12-10T11:33:20.678Z"
 }
