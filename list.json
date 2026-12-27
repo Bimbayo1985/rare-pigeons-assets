@@ -809,6 +809,10 @@
 { 
 "asset": "TIGHTROPEPGN",
 "image": "https://raw.githubusercontent.com/Bimbayo1985/rare-pigeons-assets/refs/heads/main/images/TIGHTROPEPGN.png"
+},
+{ 
+"asset": "XMASPIGEON",
+"image": "https://raw.githubusercontent.com/Bimbayo1985/rare-pigeons-assets/refs/heads/main/images/XMASPIGEON.png"
 }
 ]
 }
